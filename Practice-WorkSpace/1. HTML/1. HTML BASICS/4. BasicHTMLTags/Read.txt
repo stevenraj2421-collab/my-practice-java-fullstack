@@ -1,0 +1,175 @@
+==================================================
+BASIC HTML TAGS
+
+HTML tags are used to define elements in a web page.
+
+Tags are written inside angle brackets < >.
+
+Most HTML tags have an opening tag and a closing tag.
+
+HEADING TAGS
+
+Heading tags are used to define headings.
+
+There are 6 heading tags:
+
+<h1> → Largest heading <h2> <h3> <h4> <h5> <h6> → Smallest heading
+
+Example:
+
+<h1>Main Heading</h1> <h2>Sub Heading</h2>
+
+PARAGRAPH TAG
+
+<p> tag is used to define a paragraph.
+
+Example:
+
+<p>This is a paragraph.</p>
+
+LINE BREAK TAG
+
+<br> tag is used to break a line.
+
+It is a self-closing tag.
+
+Example:
+Hello<br>World
+
+HORIZONTAL RULE TAG
+
+<hr> tag is used to draw a horizontal line.
+
+It is a self-closing tag.
+
+Example:
+
+<hr>
+
+BOLD TAG
+
+<b> tag makes text bold.
+
+Example:
+<b>Bold Text</b>
+
+ITALIC TAG
+
+<i> tag makes text italic.
+
+Example:
+<i>Italic Text</i>
+
+UNDERLINE TAG
+
+<u> tag underlines the text.
+
+Example:
+<u>Underlined Text</u>
+
+STRONG TAG
+
+<strong> tag is used to show important text.
+
+It also displays text in bold.
+
+Example:
+<strong>Important Text</strong>
+
+EMPHASIS TAG
+
+<em> tag is used to emphasize text.
+
+It usually appears in italic.
+
+Example:
+<em>Emphasized Text</em>
+
+ANCHOR TAG (LINK)
+
+<a> tag is used to create hyperlinks.
+
+Example:
+<a href="https://www.google.com">Google</a>
+
+IMAGE TAG
+
+<img> tag is used to display images.
+
+It is a self-closing tag.
+
+Example:
+<img src="image.jpg" alt="My Image">
+
+LIST TAGS
+
+UNORDERED LIST:
+
+<ul> <li>Item 1</li> <li>Item 2</li> </ul>
+
+ORDERED LIST:
+
+<ol> <li>Item 1</li> <li>Item 2</li> </ol>
+
+DIV TAG
+
+<div> is a block-level container.
+
+Used to group elements.
+
+Example:
+
+<div> <p>Content</p> </div>
+
+SPAN TAG
+
+<span> is an inline container.
+
+Used to style part of text.
+
+Example:
+<span>Text</span>
+
+IMPORTANT POINTS
+
+• Tags are not case sensitive
+• HTML ignores extra spaces
+• Some tags are self-closing
+• Tags define structure and meaning
+
+==================================================
+BASIC HTML TAGS – INTERVIEW QUESTIONS
+
+What is an HTML tag?
+A tag is used to define elements in HTML.
+
+How many heading tags are there?
+Six (h1 to h6).
+
+Which tag is used for paragraph?
+
+<p>
+
+What is the use of <br> tag?
+To insert a line break.
+
+Which tag is used for links?
+
+<a>
+
+Which tag is used to display images?
+
+<img>
+
+What is the difference between <b> and <strong>?
+<strong> shows importance, <b> only styles text.
+
+What is the difference between <div> and <span>?
+
+<div> is block-level, <span> is inline.
+
+Are HTML tags case sensitive?
+No.
+
+Name two self-closing tags.
+<br> and <img>

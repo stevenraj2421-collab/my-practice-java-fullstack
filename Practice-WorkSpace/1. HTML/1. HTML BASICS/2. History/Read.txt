@@ -1,0 +1,115 @@
+HISTORY OF HTML
+
+HTML was created to share documents on the internet.
+
+HTML was invented by Tim Berners-Lee.
+
+HTML was created in the year 1991.
+
+HTML was developed at CERN (European Organization for Nuclear Research).
+
+The main purpose of HTML was to link documents using hyperlinks.
+
+HTML VERSIONS HISTORY
+
+HTML 1.0 (1991)
+• First version of HTML
+• Very basic
+• Supported text and hyperlinks
+
+HTML 2.0 (1995)
+• First standard version of HTML
+• Introduced forms
+• Improved page structure
+
+HTML 3.2 (1997)
+• Added support for tables
+• Added better formatting options
+• Supported basic scripting
+
+HTML 4.01 (1999)
+• Most widely used version for many years
+• Introduced CSS support
+• Improved forms and multimedia
+• Better separation of content and design
+
+XHTML (2000)
+• HTML rewritten using XML rules
+• Very strict syntax
+• All tags must be properly closed
+• Case-sensitive tags
+
+HTML5 (2014)
+• Latest major version of HTML
+• Supports audio and video without plugins
+• Supports canvas and graphics
+• Better support for mobile devices
+• Improved performance and accessibility
+
+WHY HTML EVOLVED
+
+• To improve web page design
+• To support multimedia content
+• To work efficiently on mobile devices
+• To improve performance
+• To improve accessibility
+
+CURRENT STATUS OF HTML
+
+• HTML5 is the current standard
+• Maintained by W3C and WHATWG
+• Continuously updated
+
+IMPORTANT FACTS
+
+• HTML stands for HyperText Markup Language
+• HTML is not a programming language
+• HTML is the foundation of the World Wide Web
+
+==================================================
+HTML HISTORY INTERVIEW QUESTIONS & ANSWERS
+
+Who invented HTML?
+Tim Berners-Lee invented HTML.
+
+In which year was HTML created?
+HTML was created in 1991.
+
+Where was HTML developed?
+HTML was developed at CERN.
+
+What was the main purpose of HTML?
+To share and link documents using hyperlinks.
+
+What is the first version of HTML?
+HTML 1.0.
+
+Which HTML version introduced forms?
+HTML 2.0.
+
+Which version added tables?
+HTML 3.2.
+
+Which version introduced CSS support?
+HTML 4.01.
+
+What is XHTML?
+XHTML is HTML written using XML rules.
+
+Why is XHTML strict?
+It requires proper closing of tags and case-sensitive syntax.
+
+What is the latest major version of HTML?
+HTML5.
+
+Why is HTML5 important?
+It supports audio, video, mobile devices, and modern web features.
+
+Is HTML still evolving?
+Yes, HTML is continuously updated.
+
+Who maintains HTML standards?
+W3C and WHATWG.
+
+Is HTML a programming language?
+No, HTML is a markup language.

@@ -1,0 +1,295 @@
+==================================================
+
+WHAT IS HTML
+==================================================
+
+DEFINITION OF HTML
+
+HTML stands for HyperText Markup Language.
+
+HTML is the standard markup language used to create web pages.
+
+HTML is used to structure content on the web.
+
+HTML is not a programming language.
+
+PURPOSE OF HTML
+
+The main purpose of HTML is to:
+
+• Create the structure of web pages
+• Display text, images, links, and media
+• Organize content using tags
+• Connect web pages using hyperlinks
+
+HTML vs CSS vs JAVASCRIPT
+
+HTML:
+• Used for structure
+• Defines content (text, images, links)
+• Uses tags and elements
+
+CSS:
+• Used for styling
+• Controls colors, fonts, layout
+• Makes web pages attractive
+
+JavaScript:
+• Used for interactivity
+• Handles events and logic
+• Makes web pages dynamic
+
+In simple words:
+HTML = Structure
+CSS = Design
+JavaScript = Behavior
+
+HOW BROWSERS RENDER HTML
+
+Steps followed by a browser:
+
+1. Browser reads the HTML file
+2. Browser parses HTML tags
+3. Browser creates DOM (Document Object Model)
+4. Browser applies CSS styles
+5. Browser executes JavaScript
+6. Final web page is displayed
+
+=======================================================================================
+
+WHAT IS HTML?
+
+HTML stands for HyperText Markup Language.
+
+HTML is the standard language used to create web pages.
+
+HTML is a markup language, not a programming language.
+
+HTML is used to structure content on the web.
+
+HTML tells the browser how to display text, images, links, and other content.
+
+FEATURES OF HTML
+
+• HTML is easy to learn
+• HTML uses tags and elements
+• HTML is platform independent
+• HTML is a static language
+• HTML works with CSS and JavaScript
+
+HTML PAGE STRUCTURE
+
+Every HTML page has a basic structure.
+
+Main parts of an HTML page:
+• <!DOCTYPE html>
+• <html>
+• <head>
+• <body>
+
+DOCTYPE DECLARATION
+<!DOCTYPE html>
+
+• Tells the browser that the document is HTML5
+• Must be written at the top of the HTML file
+
+HTML TAG
+<html>
+
+• Root element of an HTML page
+• All other HTML tags are written inside it
+
+HEAD TAG
+<head>
+
+• Contains metadata (information about the page)
+• Not visible in the browser
+
+Common head elements:
+• <title>
+• <meta>
+• <link>
+• <style>
+
+TITLE TAG
+<title>
+
+• Sets the title of the web page
+• Appears on the browser tab
+
+BODY TAG
+<body>
+
+• Contains visible content of the web page
+• Everything shown in the browser is inside body
+
+Examples:
+• Headings
+• Paragraphs
+• Images
+• Links
+• Tables
+
+HTML ELEMENTS
+
+HTML Element = Opening Tag + Content + Closing Tag
+
+Example:
+
+<p>Paragraph</p>
+COMMON HTML TAGS
+<h1> to <h6> → Headings <p> → Paragraph <a> → Link <img> → Image <br> → Line break
+SIMPLE HTML DOCUMENT
+<!DOCTYPE html> <html> <head> <title>Page Title</title> </head> <body> <h1>My First Heading</h1> <p>My first paragraph.</p> </body> </html>
+EXPLANATION
+
+• <!DOCTYPE html> → Defines HTML5
+• <html> → Root element
+• <head> → Page information
+• <title> → Browser tab title
+• <body> → Visible page content
+• <h1> → Heading
+• <p> → Paragraph
+
+IMPORTANT POINTS
+
+• HTML uses angle brackets < >
+• HTML tags are not case sensitive
+• Most tags have opening and closing tags
+• HTML file extension is .html
+
+===================================================
+
+2. HTML DOCUMENT STRUCTURE
+
+Every HTML page follows a basic structure.
+
+<!DOCTYPE html>
+
+• Declares the document type
+• Tells the browser the document is HTML5
+• Always written at the top
+
+<html> TAG -------------------------------------------------- • Root element of an HTML document • All HTML content is inside this tag
+<head> TAG -------------------------------------------------- • Contains metadata (page information) • Not visible in the browser
+
+Includes:
+• <title>
+• <meta>
+• <link>
+• <style>
+
+<title> TAG -------------------------------------------------- • Defines the title of the web page • Appears on the browser tab
+<body> TAG -------------------------------------------------- • Contains visible content of the page • Everything shown in the browser is inside body
+
+Examples:
+• Headings
+• Paragraphs
+• Images
+• Links
+• Tables
+
+BASIC HTML STRUCTURE EXAMPLE
+<!DOCTYPE html> <html> <head> <title>My Page</title> </head> <body> <h1>Hello World</h1> <p>This is my first web page.</p> </body> </html>
+
+==================================================
+HTML INTERVIEW QUESTIONS & ANSWERS (BASIC)
+
+What is HTML?
+HTML is a markup language used to create and structure web pages.
+
+Is HTML a programming language?
+No, HTML is a markup language.
+
+What does HTML stand for?
+HyperText Markup Language.
+
+What is a tag in HTML?
+A tag is used to define elements in HTML.
+
+What is an HTML element?
+An HTML element consists of an opening tag, content, and a closing tag.
+
+What is <!DOCTYPE html>?
+It tells the browser that the document is HTML5.
+
+What is the root element of HTML?
+
+<html> tag.
+
+What is the use of <head> tag?
+It stores metadata and page information.
+
+What is the use of <title> tag?
+It sets the title shown on the browser tab.
+
+What is the use of <body> tag?
+It contains all visible content of the web page.
+
+==================================================
+HTML INTERVIEW QUESTIONS (INTERMEDIATE)
+
+What is the difference between HTML and XHTML?
+HTML is flexible, XHTML follows strict XML rules.
+
+Are HTML tags case sensitive?
+No, HTML tags are not case sensitive.
+
+What is a self-closing tag?
+A tag that does not need a closing tag (example: <br>, <img>).
+
+What is the extension of an HTML file?
+.html or .htm
+
+Can HTML work without CSS?
+Yes, but CSS is used for styling.
+
+==================================================
+HTML INTERVIEW QUESTIONS (ADVANCED – BASIC LEVEL)
+
+What is semantic HTML?
+HTML tags that clearly describe their meaning (like <header>, <footer>).
+
+Why is HTML important?
+HTML is the foundation of all web pages.
+
+Can HTML create dynamic websites?
+No, HTML alone cannot create dynamic websites.
+
+Which technologies work with HTML?
+CSS and JavaScript.
+
+What happens if <!DOCTYPE> is missing?
+Browser may render the page incorrectly.
+
+INTERVIEW QUESTIONS & ANSWERS
+
+What is HTML?
+HTML is a markup language used to create web pages.
+
+What is the main purpose of HTML?
+To structure and display content on the web.
+
+Is HTML a programming language?
+No, HTML is a markup language.
+
+What is the difference between HTML and CSS?
+HTML creates structure, CSS styles the page.
+
+What is the role of JavaScript?
+JavaScript adds interactivity to web pages.
+
+What is <!DOCTYPE html>?
+It tells the browser that the document is HTML5.
+
+What is the root element of HTML?
+The <html> tag.
+
+What is the use of <head> tag?
+To store metadata and page information.
+
+What is the use of <title> tag?
+To display the page title on the browser tab.
+
+What does the <body> tag contain?
+All visible content of the web page.

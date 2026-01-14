@@ -1,0 +1,170 @@
+==================================================
+HTML TEXT FORMATTING TAGS
+
+Text formatting tags are used to change the appearance and meaning of text in HTML.
+
+Some tags only style text, while others add semantic meaning.
+
+<b> – BOLD TAG
+
+• Makes text bold
+• No semantic importance
+
+Example:
+<b>Bold Text</b>
+
+<strong> – STRONG TAG
+
+• Shows important text
+• Text appears bold
+• Semantic tag
+
+Example:
+<strong>Important Text</strong>
+
+<i> – ITALIC TAG
+
+• Makes text italic
+• No semantic meaning
+
+Example:
+<i>Italic Text</i>
+
+<em> – EMPHASIS TAG
+
+• Emphasizes text
+• Text appears italic
+• Semantic tag
+
+Example:
+<em>Emphasized Text</em>
+
+<u> – UNDERLINE TAG
+
+• Underlines text
+
+Example:
+<u>Underlined Text</u>
+
+<mark> – MARK TAG
+
+• Highlights text
+• Used to mark important content
+
+Example:
+<mark>Highlighted Text</mark>
+
+<small> – SMALL TEXT TAG
+
+• Displays smaller text
+
+Example:
+<small>Small Text</small>
+
+<del> – DELETED TEXT TAG
+
+• Shows deleted or removed text
+• Text appears with a line through it
+
+Example:
+<del>Old Price</del>
+
+<ins> – INSERTED TEXT TAG
+
+• Shows inserted or added text
+• Text appears underlined
+
+Example:
+<ins>New Price</ins>
+
+<sub> – SUBSCRIPT TAG
+
+• Displays subscript text
+
+Example:
+H<sub>2</sub>O
+
+<sup> – SUPERSCRIPT TAG
+
+• Displays superscript text
+
+Example:
+x<sup>2</sup>
+
+<code> – CODE TAG
+
+• Displays computer code
+• Uses monospace font
+
+Example:
+<code>console.log()</code>
+
+<pre> – PRE-FORMATTED TEXT TAG
+
+• Preserves spaces and line breaks
+
+Example:
+
+<pre> Line 1 Line 2 </pre>
+<blockquote> – BLOCK QUOTE TAG
+
+• Used for long quotations
+
+Example:
+
+<blockquote>This is a quote</blockquote>
+
+<q> – INLINE QUOTE TAG
+
+• Used for short inline quotations
+
+Example:
+<q>Short quote</q>
+
+DIFFERENCE: PRESENTATIONAL vs SEMANTIC TAGS
+
+Presentational Tags:
+• <b>
+• <i>
+• <u>
+
+Semantic Tags:
+• <strong>
+• <em>
+• <mark>
+• <del>
+• <ins>
+
+IMPORTANT POINTS
+
+• Semantic tags improve accessibility
+• Semantic tags help SEO
+• Formatting tags improve readability
+
+==================================================
+TEXT FORMATTING TAGS – INTERVIEW QUESTIONS
+
+What are text formatting tags?
+They are used to format and style text in HTML.
+
+Difference between <b> and <strong>?
+<strong> adds meaning, <b> only styles text.
+
+Difference between <i> and <em>?
+<em> adds emphasis, <i> only styles text.
+
+Which tag highlights text?
+
+<mark>
+
+Which tag is used for deleted text?
+
+<del>
+
+Which tag is used for subscript?
+
+<sub>
+
+Which tag preserves spaces?
+
+<pre> 8. Which tag is used to display code? <code> 9. Which tags improve SEO? Semantic tags like <strong> and <em> -------------------------------------------------- END OF TEXT FORMATTING TAGS NOTES

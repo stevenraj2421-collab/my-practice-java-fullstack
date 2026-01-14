@@ -1,0 +1,415 @@
+==================================================
+COMPLETE HTML ROADMAP (BASIC TO ADVANCED)
+==============================
+PHASE 0: WEB FUNDAMENTALS (ADDED – IMPORTANT)
+
+Basics of Web
+
+What is Internet
+
+What is Website
+
+What is Webpage
+
+Static vs Dynamic Websites
+
+Client and Server
+
+Browser and Web Server
+
+URL, Domain, Hosting
+
+HTTP vs HTTPS
+
+(Interview Importance: HIGH)
+
+==============================
+PHASE 1: HTML BASICS
+
+What is HTML
+
+Definition of HTML
+
+Purpose of HTML
+
+History of HTML
+
+HTML versions overview
+
+HTML vs CSS vs JavaScript
+
+How browsers render HTML (Parsing, DOM)
+
+HTML Document Structure
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+<body>
+
+Valid HTML structure
+
+HTML file extension (.html, .htm)
+
+Basic HTML Tags
+
+Headings: <h1> to <h6>
+
+Paragraph: <p>
+
+Line break: <br>
+
+Horizontal rule: <hr>
+
+Comments: <!-- comment -->
+
+Empty / self-closing tags
+
+Text Formatting Tags
+
+<b>, <strong>
+
+<i>, <em>
+
+<u>, <mark>
+
+<small>, <del>, <ins>
+
+<sup>, <sub>
+
+<code>, <pre>
+
+==============================
+PHASE 2: CORE HTML ELEMENTS
+
+Links and Images
+
+Anchor tag <a>
+
+href, target, download
+
+Absolute vs Relative URLs
+
+Image tag <img>
+
+src, alt, width, height
+
+Image formats (jpg, png, svg, webp)
+
+Lists
+
+Ordered list <ol>
+
+Unordered list <ul>
+
+List item <li>
+
+Description list <dl>
+
+<dt>, <dd>
+
+Nested lists
+
+Tables
+
+<table>
+<tr>, <td>, <th>
+<thead>, <tbody>, <tfoot>
+
+rowspan, colspan
+
+<caption>
+
+Table accessibility basics
+
+==============================
+PHASE 3: HTML FORMS
+
+Form Basics
+
+<form>
+
+action, method
+
+GET vs POST
+
+Form submission flow
+
+Input Elements
+
+<input> types:
+text, password, email
+number, tel, url
+date, time, month
+radio, checkbox
+file, submit, reset
+hidden, color, range
+
+<label>
+<textarea>
+
+<select>, <option>, <optgroup>
+
+<button>
+
+Form Attributes
+
+name, value
+
+required
+
+readonly
+
+disabled
+
+placeholder
+
+maxlength, minlength
+
+min, max, step
+
+pattern
+
+autocomplete
+
+autofocus
+
+Form Validation (ADDED)
+
+HTML5 validation
+
+required validation
+
+pattern validation
+
+client-side validation
+
+limitations of HTML validation
+
+==============================
+PHASE 4: HTML5 (MODERN HTML)
+
+Semantic Tags
+
+<header>
+<nav>
+<section>
+<article>
+<aside>
+<main>
+<footer>
+
+Benefits of semantic HTML
+
+Multimedia
+
+<audio>
+<video>
+<source>
+
+controls, autoplay, loop, muted
+
+preload
+
+poster attribute
+
+HTML5 New Elements
+
+<figure>, <figcaption>
+<details>, <summary>
+<dialog>
+
+<progress>, <meter>
+
+<time>
+<template>
+==============================
+PHASE 5: ADVANCED HTML
+
+Global Attributes
+
+id
+
+class
+
+style
+
+title
+
+hidden
+
+tabindex
+
+contenteditable
+
+draggable
+
+data-* attributes
+
+Block vs Inline Elements
+
+Block-level elements
+
+Inline elements
+
+Inline-block concept
+
+Iframes and Embeds
+
+<iframe>
+
+sandbox attribute
+
+YouTube embed
+
+Google Maps embed
+
+Security concerns
+
+Meta Tags and SEO
+
+<meta charset>
+
+viewport
+
+description
+
+keywords
+
+author
+
+robots
+
+SEO-friendly HTML structure
+
+Accessibility (A11Y)
+
+alt attribute
+
+label for inputs
+
+semantic tags
+
+tabindex
+
+ARIA roles (basic)
+
+Screen reader support
+
+==============================
+PHASE 6: PERFORMANCE & BEST PRACTICES (ADDED)
+
+HTML Best Practices
+
+Proper indentation
+
+Clean structure
+
+Meaningful tag usage
+
+Avoid inline styles
+
+Use semantic tags
+
+Commenting best practices
+
+HTML Security Basics (ADDED)
+
+Avoid inline scripts
+
+Safe iframe usage
+
+HTML injection basics
+
+Importance of HTTPS
+
+==============================
+PHASE 7: PRACTICE & PROJECTS
+
+Practice Projects
+
+Resume webpage
+
+Registration form
+
+Login page
+
+School timetable
+
+Blog page
+
+Product page
+
+Static website (multi-page)
+
+Form with validation
+
+Debugging HTML
+
+Common HTML errors
+
+Missing closing tags
+
+Invalid nesting
+
+Browser DevTools basics
+
+==============================
+PHASE 8: INTERVIEW PREPARATION
+
+Important Interview Topics
+
+HTML vs HTML5
+
+Block vs Inline elements
+
+id vs class
+
+GET vs POST
+
+Semantic tags
+
+Forms validation
+
+Accessibility basics
+
+SEO basics
+
+iframe risks
+
+Common Interview Questions
+
+What is HTML?
+
+Why HTML5?
+
+What is DOM?
+
+What is semantic HTML?
+
+Difference between <div> and <section>
+
+What is alt attribute?
+
+How browser renders HTML?
+
+What happens if DOCTYPE is missing?
+
+How forms work?
+
+What is accessibility?
+
+Coding Practice for Interviews
+
+Write valid HTML
+
+Fix broken HTML
+
+Convert UI design to HTML
+
+Write SEO-friendly HTML
+
+Create form without errors
+
+==================================================

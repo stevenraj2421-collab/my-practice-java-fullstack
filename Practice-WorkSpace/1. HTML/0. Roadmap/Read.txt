@@ -1,0 +1,173 @@
+HTML ROADMAP (BASIC TO ADVANCED)
+
+==============================
+PHASE 1: HTML BASICS
+==============================
+
+1. What is HTML
+- Definition of HTML
+- Purpose of HTML
+- HTML vs CSS vs JavaScript
+- How browsers render HTML
+
+2. HTML Document Structure
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <body>
+
+3. Basic HTML Tags
+- Headings: <h1> to <h6>
+- Paragraph: <p>
+- Line break: <br>
+- Horizontal rule: <hr>
+- Comments: <!-- comment -->
+
+4. Text Formatting Tags
+- <b>, <strong>
+- <i>, <em>
+- <u>, <mark>
+- <small>, <del>
+- <sup>, <sub>
+
+==============================
+PHASE 2: CORE HTML ELEMENTS
+==============================
+
+5. Links and Images
+- <a> tag
+- href, target attributes
+- <img> tag
+- src, alt, width, height
+
+6. Lists
+- Ordered list <ol>
+- Unordered list <ul>
+- List item <li>
+- Description list <dl>, <dt>, <dd>
+
+7. Tables
+- <table>
+- <tr>, <td>, <th>
+- <thead>, <tbody>, <tfoot>
+- rowspan, colspan
+- caption
+
+==============================
+PHASE 3: HTML FORMS
+==============================
+
+8. Form Basics
+- <form>
+- action, method
+
+9. Input Elements
+- <input> types:
+  text, password, email
+  number, date
+  radio, checkbox
+  file, submit, reset
+- <label>
+- <textarea>
+- <select>, <option>
+
+10. Form Attributes
+- name, value
+- required
+- readonly
+- disabled
+- placeholder
+- maxlength, min, max
+
+==============================
+PHASE 4: HTML5
+==============================
+
+11. Semantic Tags
+- <header>
+- <nav>
+- <section>
+- <article>
+- <aside>
+- <main>
+- <footer>
+
+12. Multimedia
+- <audio>
+- <video>
+- <source>
+- controls, autoplay, loop
+
+13. HTML5 New Elements
+- <figure>, <figcaption>
+- <details>, <summary>
+- <progress>, <meter>
+
+==============================
+PHASE 5: ADVANCED HTML
+==============================
+
+14. Global Attributes
+- id
+- class
+- style
+- title
+- hidden
+- data-* attributes
+
+15. Iframes and Embeds
+- <iframe>
+- YouTube embed
+- Google Maps embed
+
+16. Meta Tags and SEO
+- charset
+- viewport
+- description
+- keywords
+
+17. Accessibility (A11Y)
+- alt attribute
+- label for inputs
+- semantic tags
+- ARIA basics
+
+==============================
+PHASE 6: PRACTICE
+==============================
+
+18. Projects
+- Resume webpage
+- Registration form
+- Login page
+- School timetable
+- Blog page
+- Static website
+
+19. Best Practices
+- Proper indentation
+- Semantic HTML
+- Clean structure
+- SEO friendly code
+
+==============================
+PHASE 7: INTERVIEW PREPARATION
+==============================
+
+20. Interview Topics
+- HTML vs HTML5
+- Block vs Inline elements
+- id vs class
+- GET vs POST
+- Semantic tags
+- Forms validation
+
+21. Coding Practice
+- Write error-free HTML
+- Debug HTML code
+- Convert design to HTML
+
+==============================
+END OF HTML ROADMAP
+==============================

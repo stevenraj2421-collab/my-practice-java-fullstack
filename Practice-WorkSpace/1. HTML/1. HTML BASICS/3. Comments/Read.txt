@@ -1,0 +1,69 @@
+HTML COMMENTS
+
+HTML comments are used to write notes in HTML code.
+
+Comments help developers understand the code.
+
+Comments are not displayed in the browser.
+
+Comments are ignored by the browser.
+
+SYNTAX OF HTML COMMENTS
+<!-- This is an HTML comment -->
+SINGLE-LINE COMMENT
+<!-- This is a single-line comment -->
+MULTI-LINE COMMENT
+<!-- This is a multi-line HTML comment -->
+USES OF HTML COMMENTS
+
+• To explain HTML code
+• To make code readable
+• To leave notes for other developers
+• To temporarily disable HTML code
+
+COMMENTING OUT HTML CODE
+<!-- <p>This paragraph will not be displayed</p> -->
+IMPORTANT RULES
+
+• Comments start with <!-- • Comments end with -->
+• Do not nest comments
+• Comments should not contain -- inside
+
+ADVANTAGES OF HTML COMMENTS
+
+• Improves code readability
+• Helps in debugging
+• Useful for teamwork
+
+DISADVANTAGES
+
+• Too many comments make code messy
+• Comments increase file size slightly
+
+==================================================
+HTML COMMENTS – INTERVIEW QUESTIONS & ANSWERS
+
+What are HTML comments?
+HTML comments are notes written inside HTML code that are not shown in the browser.
+
+What is the syntax for HTML comments?
+
+<!-- comment -->
+
+Are HTML comments visible to users?
+No, they are not visible in the browser.
+
+Can HTML comments span multiple lines?
+Yes, HTML comments can be multi-line.
+
+Can we nest HTML comments?
+No, HTML comments cannot be nested.
+
+Why are HTML comments used?
+To explain code and improve readability.
+
+Can comments be used to hide HTML code?
+Yes, comments can temporarily disable HTML code.
+
+Do comments affect page performance?
+No, they do not affect performance significantly.
